@@ -1,0 +1,16 @@
+name = "upload-speed-test"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+# Workers configuration
+# You can deploy this to workers.dev subdomain or your own domain
+
+[env.production]
+name = "upload-speed-test"
+# Uncomment and configure if you want to use a custom domain
+# routes = [
+#   { pattern = "upload-test.example.com", zone_name = "example.com" }
+# ]
+
+[env.staging]
+name = "upload-speed-test-staging"

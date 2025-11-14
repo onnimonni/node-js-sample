@@ -4,10 +4,17 @@
   "description": "A sample Node.js app using Express 4",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "wrangler:dev": "wrangler dev",
+    "wrangler:deploy": "wrangler deploy",
+    "wrangler:deploy:staging": "wrangler deploy --env staging",
+    "wrangler:deploy:production": "wrangler deploy --env production"
   },
   "dependencies": {
     "express": "^4.13.3"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
   },
   "engines": {
     "node": "4.0.0"
